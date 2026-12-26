@@ -139,7 +139,7 @@ a{color:inherit}
             <h3>Labels on every screen</h3>
             <ul class="legend">
               <li><span class="pill tone-included">Included</span><span>In the lean estimate for opening day.</span></li>
-              <li><span class="pill tone-adds">Adds</span><span>Extra cost on top. Hours are shown where they have been estimated.</span></li>
+              <li><span class="pill tone-adds">Adds</span><span>Extra cost on top of the opening-day build. Not yet priced.</span></li>
               <li><span class="pill tone-blocked">Blocked</span><span>Cannot be promised until a vendor or BIÂN answers.</span></li>
               <li><span class="pill tone-decision">Decision</span><span>Same build cost either way. A choice for the medical team.</span></li>
             </ul>
@@ -150,7 +150,7 @@ a{color:inherit}
           <div class="forks" id="fork-list"></div>
         </div>
         <div class="notes">
-          <p>Hours are planning figures, not quotes. Every name and value on these screens is invented sample data. Colours, fonts and the wordmark are placeholders until BIÂN's brand assets arrive.</p>
+          <p>Every name and value on these screens is invented sample data. Colours, fonts and the wordmark are placeholders until BIÂN's brand assets arrive.</p>
           <p>Later, and not on these screens: wearables, Apple Health, outside record upload, weekly itinerary, AI concierge, care-team tools, QuickBooks.</p>
         </div>
       </div>
@@ -280,24 +280,24 @@ const SCREENS = [
 const FORKS = {
   A:{title:'Explanations', question:'Are explanations written by AI on opening day, or later?', options:[
     {svg:'FA-1', name:'Approved wording', tone:'included', label:'Included', spots:[...TABS, back('P03'), [20,632,350,42,'P05'], [20,676,350,42,'P07']]},
-    {svg:'FA-2', name:'AI-written', tone:'adds', label:'Adds 120\u2013220 h \u00b7 needs clinical sign-off', spots:[...TABS, back('P03'), [20,702,350,44,'P05']]}]},
+    {svg:'FA-2', name:'AI-written', tone:'adds', label:'Adds cost \u00b7 not yet priced \u00b7 needs clinical sign-off', spots:[...TABS, back('P03'), [20,702,350,44,'P05']]}]},
   B:{title:'Care team', question:'Do patients need notes from the Jane disciplines inside the app on opening day?', options:[
     {svg:'FB-1', name:'Link to Jane', tone:'included', label:'Included', spots:[...TABS, AVATAR]},
     {svg:'FB-2', name:'Summary form in the app', tone:'adds', label:'Small addition \u00b7 not yet priced', spots:[...TABS, AVATAR]},
     {svg:'FB-3', name:'Notes from Jane', tone:'blocked', label:'Blocked \u00b7 needs Jane approval', spots:[...TABS, AVATAR]}]},
   C:{title:'Appointments', question:'What should Visits do in the app: link out, show what is booked, or take bookings?', options:[
     {svg:'FC-1', name:'Link out', tone:'included', label:'Included', spots:[...TABS, AVATAR]},
-    {svg:'FC-2', name:'Show upcoming visits', tone:'adds', label:'Adds cost \u00b7 not priced', spots:[...TABS, AVATAR]},
+    {svg:'FC-2', name:'Show upcoming visits', tone:'adds', label:'Adds cost \u00b7 not yet priced', spots:[...TABS, AVATAR]},
     {svg:'FC-3', name:'Book in the app', tone:'blocked', label:'Adds a lot \u00b7 blocked for Jane', spots:[...TABS, AVATAR]}]},
   D:{title:'Messages', question:'Keep messaging in healow, or replace it with messaging in the app?', options:[
     {svg:'FD-1', name:'Existing portal', tone:'included', label:'Included', spots:[...TABS, back('P02'), [20,372,350,68,'P07']]},
-    {svg:'FD-2', name:'In-app messaging', tone:'adds', label:'Adds 140\u2013220 h', spots:[...TABS, back('P02')]}]},
+    {svg:'FD-2', name:'In-app messaging', tone:'adds', label:'Adds cost \u00b7 not yet priced', spots:[...TABS, back('P02')]}]},
   E:{title:'Release rule', question:'Does a clinician review every result, or do results inside the lab range release on their own?', options:[
     {svg:'FE-1', name:'Review everything', tone:'decision', label:'Same cost \u00b7 medical team decision', spots:[...SIDEBAR, [272,204,120,30,'S03'], [272,262,120,30,'S03'], [1158,202,83,30,'S06']]},
     {svg:'FE-2', name:'Auto-release in range', tone:'decision', label:'Same cost \u00b7 medical team decision', spots:[...SIDEBAR, [272,308,120,30,'S03'], [272,559,120,30,'S03'], [1158,306,83,30,'S06']]}]},
   F:{title:'In-house diagnostics', question:'How do results from in-house equipment, such as the DEXA scanner, get into the app?', options:[
     {svg:'FF-1', name:'Staff key in values', tone:'included', label:'Included', spots:[...SIDEBAR, [474,700,220,44,'S04']]},
-    {svg:'FF-2', name:'Software reads the PDF', tone:'adds', label:'Adds 100\u2013180 h', spots:[...SIDEBAR, [494,700,240,44,'S04']]},
+    {svg:'FF-2', name:'Software reads the PDF', tone:'adds', label:'Adds cost \u00b7 not yet priced', spots:[...SIDEBAR, [494,700,240,44,'S04']]},
     {svg:'FF-3', name:'Machine sends values', tone:'blocked', label:'Blocked on make and model', spots:[...SIDEBAR, [288,700,220,44,'S04']]}]}
 };
 
